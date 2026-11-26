@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-miezi3ktY914WyuDuir+immACgqyEwDYcPNl8N0HJ08='; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>brand brain</title>
+<meta name="description" content="마케터 유승현. 기획자, 연출자, 창작자, 엔지니어, 트렌드, 컬처.">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(fonts/Pretendard-Regular.subset.woff2) format("woff2")}
+@font-face{font-family:Pretendard;font-weight:600;font-display:swap;src:url(fonts/Pretendard-SemiBold.subset.woff2) format("woff2")}
+@font-face{font-family:Pretendard;font-weight:800;font-display:swap;src:url(fonts/Pretendard-ExtraBold.subset.woff2) format("woff2")}
+:root{--white:#fff;--paper:#f2f3f5;--ink:#101114;--mute:#6b7078;--black:#08090b;--onblack:#f5f6f8;--dim:#8b9099;--line:#e3e5e9;--lineb:#23262c;--blue:#2f6bff;--blueb:#5c8dff;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;word-break:keep-all}
+.gut{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.num{font-variant-numeric:tabular-nums}
+.top{position:absolute;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;height:56px;padding-top:env(safe-area-inset-top,0px);box-sizing:content-box;color:#fff;pointer-events:none}
+.top b{font-weight:800;font-size:17px;letter-spacing:-.02em}.top span{font-size:13px;font-weight:600}
+/* 첫 화면 */
+.hero{background:var(--black);color:var(--onblack);min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-block:96px 40px}
+.hero h1{margin:0;font-weight:800;font-size:clamp(64px,17.5vw,260px);line-height:.86;letter-spacing:-.055em}
+.hero h1 span{display:block}.hero h1 .b2{color:var(--blueb)}
+.hero-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 40px;margin-top:clamp(28px,5vw,64px);border-top:1px solid var(--lineb);padding-top:20px;font-size:clamp(20px,2.6vw,34px);font-weight:800;letter-spacing:-.03em}
+.roll{display:inline-block;position:relative;height:1.3em;line-height:1.3;overflow:hidden;vertical-align:top;color:var(--blueb);min-width:4.2em;text-align:right}
+.roll i{display:block;font-style:normal;height:1.3em;line-height:1.3em;transition:transform .6s cubic-bezier(.2,.7,.1,1)}
+.rise{opacity:0;transform:translateY(40px);animation:rise .9s cubic-bezier(.2,.7,.1,1) forwards}
+.hero h1 .b2.rise{animation-delay:.12s}.hero-row.rise{animation-delay:.3s}
+@keyframes rise{to{opacity:1;transform:none}}
+/* 선언 */
+.say{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:end;padding-block:clamp(72px,11vw,160px) 0;overflow:hidden}
+.say h2{margin:0 0 clamp(40px,8vw,120px);font-weight:800;font-size:clamp(40px,8.4vw,128px);line-height:1;letter-spacing:-.05em}
+.say h2 em{font-style:normal;color:var(--blue)}
+.say p{margin:20px 0 0;font-size:clamp(15px,1.5vw,19px);font-weight:600;color:var(--mute);max-width:26em}
+.say img{display:block;width:100%;height:auto;align-self:end}
+/* 여섯 얼굴 */
+.faces{position:relative}
+.face{position:sticky;top:0;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding-block:32px 32px;overflow:hidden}
+.face.w{background:var(--white);color:var(--ink)}.face.k{background:var(--black);color:var(--onblack)}.face.b{background:var(--blue);color:#fff}.face.p{background:var(--paper);color:var(--ink)}
+.face-top{display:flex;justify-content:space-between;font-size:13px;font-weight:600;opacity:.7}
+.face h3{margin:0;font-weight:800;font-size:clamp(84px,19vw,300px);line-height:.9;letter-spacing:-.06em;position:relative;z-index:1;transform:translateY(.25em);opacity:0;transition:transform .9s cubic-bezier(.2,.7,.1,1),opacity .6s}
+.face.in h3{transform:none;opacity:1}
+.face-bot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 40px;position:relative;z-index:1}
+.face-bot strong{font-size:clamp(20px,2.6vw,34px);font-weight:800;letter-spacing:-.03em}
+.face-bot span{font-size:clamp(14px,1.4vw,17px);font-weight:600;opacity:.72;max-width:30em}
+.motif{position:absolute;right:max(20px,env(safe-area-inset-right,0px));top:72px;width:min(28vw,50svh);aspect-ratio:1;opacity:0;transition:opacity .8s .2s}
+.face.in .motif{opacity:1}
+.motif svg{width:100%;height:100%;overflow:visible}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6%;width:100%;height:100%}
+.cal i{border-radius:22%;background:var(--paper);transform:scale(.4);transition:transform .5s,background .5s}
+.face.in .cal i{transform:none}.cal i.on{background:var(--blue)}.cal i.ink{background:var(--ink)}
+.reel{display:flex;gap:4%;height:100%;align-items:center;justify-content:flex-end}
+.reel img{width:30%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;transform:translateY(40px);transition:transform .8s cubic-bezier(.2,.7,.1,1)}
+.reel img:nth-child(2){transition-delay:.1s;margin-top:18%}.reel img:nth-child(3){transition-delay:.2s}
+.face.in .reel img{transform:none}
+.draw{stroke-dasharray:var(--len,600);stroke-dashoffset:var(--len,600);transition:stroke-dashoffset 1.4s .3s ease}
+.face.in .draw{stroke-dashoffset:0}
+/* 숫자 */
+.nums{background:var(--black);color:var(--onblack);padding-block:clamp(72px,10vw,140px);position:relative;z-index:2}
+.nums h2,.with h2{margin:0;font-size:clamp(20px,2.6vw,34px);font-weight:800;letter-spacing:-.03em}
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px;border-top:1px solid var(--lineb)}
+.grid6 div{padding:28px 0 32px;border-bottom:1px solid var(--lineb)}
+.grid6 b{display:block;font-weight:800;font-size:clamp(40px,7.4vw,112px);letter-spacing:-.05em;line-height:1}
+.grid6 b i{font-style:normal;font-size:.36em;letter-spacing:-.02em;margin-left:.08em;color:var(--blueb)}
+.grid6 div>span{display:block;margin-top:10px;font-size:14px;font-weight:600;color:var(--dim)}
+/* 함께 */
+.with{padding-block:clamp(72px,10vw,140px) clamp(48px,7vw,96px);overflow:hidden;position:relative;z-index:2;background:var(--white)}
+.mq{display:flex;gap:0;margin-top:28px;white-space:nowrap;font-weight:800;font-size:clamp(34px,6vw,88px);letter-spacing:-.045em;line-height:1.25}
+.mq div{display:flex;flex:none;animation:mq 46s linear infinite}
+.mq.r div{animation-direction:reverse;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.mq span{padding-right:.6em}.mq span:nth-child(3n+1){color:var(--blue);-webkit-text-stroke:0}
+@keyframes mq{to{transform:translateX(-100%)}}
+/* 맺음 */
+.end{background:var(--blue);color:#fff;padding-block:clamp(80px,12vw,180px) 40px;position:relative;z-index:2}
+.end h2{margin:0;font-weight:800;font-size:clamp(40px,8.4vw,128px);line-height:1;letter-spacing:-.05em}
+.end-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.pill{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:999px;background:#fff;color:var(--blue);font-weight:800;font-size:16px}
+.pill.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+.foot{margin-top:clamp(56px,9vw,120px);font-size:13px;opacity:.8}
+.still{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--ink);color:#fff;font:600 14px Pretendard,sans-serif;cursor:pointer;box-shadow:0 0 0 1.5px #fff}
+@media (max-width:719.98px){
+  .say{grid-template-columns:1fr}.say h2{margin-bottom:0}.say img{max-width:340px;margin:32px 0 0 auto}
+  .motif{width:min(62vw,34svh);top:72px;opacity:0}.face.in .motif{opacity:.9}
+  .grid6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .face h3{font-size:clamp(84px,27vw,200px)}
+}
+.calm .rise{animation:none;opacity:1;transform:none}
+.calm .face{position:relative}.calm .face h3,.calm .motif{opacity:1;transform:none}
+.calm .cal i,.calm .reel img{transform:none}.calm .draw{stroke-dashoffset:0}
+.calm .mq{flex-wrap:wrap;white-space:normal}.calm .mq div{animation:none;flex-wrap:wrap;flex:1 1 100%}.calm .mq div+div{display:none}
+.calm *{transition:none!important}
+</style>
+</head>
+<body>
+
+<div class="top gut"><b>brand brain</b><span>유승현</span></div>
+
+<header class="hero gut">
+  <h1><span class="rise">brand</span><span class="b2 rise">brain</span></h1>
+  <div class="hero-row rise">
+    <span>마케터 유승현</span>
+    <span>그리고 <span class="roll" id="roll" aria-label="기획자, 연출자, 창작자, 엔지니어, 트렌드, 컬처"><i>기획자</i><i>연출자</i><i>창작자</i><i>엔지니어</i><i>트렌드</i><i>컬처</i><i>기획자</i></span></span>
+  </div>
+</header>
+
+<section class="say gut">
+  <div>
+    <h2>마케팅은<br><em>싸워야</em> 한다</h2>
+    <p>브랜드의 머리가 되어 생각하고, 손이 되어 만드는 사람. 산업이 바뀌어도 일하는 방식은 같음.</p>
+  </div>
+  <img src="img/portrait.jpg" alt="유승현" width="720" height="564">
+</section>
+
+<section class="faces" id="faces" aria-label="여섯 얼굴">
+  <article class="face w gut">
+    <div class="face-top"><span>01 / 06</span><span>마케터 유승현의 여섯 얼굴</span></div>
+    <div class="motif"><div class="cal" id="cal"></div></div>
+    <h3>기획자</h3>
+    <div class="face-bot"><strong>판을 짜는 사람</strong><span>한 해의 마케팅 캘린더, 통합 캠페인, 제휴 프로모션까지. 무엇을 언제 왜 하는지 먼저 정함.</span></div>
+  </article>
+  <article class="face k gut">
+    <div class="face-top"><span>02 / 06</span><span>연출</span></div>
+    <div class="motif"><svg viewBox="0 0 200 200" fill="none" stroke="#f5f6f8" stroke-width="2"><rect class="draw" style="--len:520" x="60" y="10" width="101" height="180" rx="12"/><path class="draw" style="--len:120" d="M96 78l34 22-34 22z" stroke="#5c8dff" fill="#5c8dff"/><path class="draw" style="--len:200" d="M10 170h34M10 150h22M10 130h34" stroke="#8b9099"/></svg></div>
+    <h3>연출자</h3>
+    <div class="face-bot"><strong>장면을 설계하는 사람</strong><span>방송 예능 후반작업에서 배운 눈. 촬영 가이드 70여 종으로 첫 3초와 컷의 순서를 정함.</span></div>
+  </article>
+  <article class="face b gut">
+    <div class="face-top"><span>03 / 06</span><span>창작</span></div>
+    <div class="motif"><div class="reel"><img src="img/t01.jpg" alt=""><img src="img/t03.jpg" alt=""><img src="img/t06.jpg" alt=""></div></div>
+    <h3>창작자</h3>
+    <div class="face-bot"><strong>직접 만드는 사람</strong><span>기획서에서 끝내지 않음. 문구와 화면, 블로그와 인스타까지 손으로 만들어 냄.</span></div>
+  </article>
+  <article class="face p gut">
+    <div class="face-top"><span>04 / 06</span><span>구조</span></div>
+    <div class="motif"><svg viewBox="0 0 200 200" fill="none" stroke="#101114" stroke-width="2"><path class="draw" style="--len:420" d="M30 40h60v40H30zM110 120h60v40h-60z"/><path class="draw" style="--len:260" d="M60 80v60h50M140 120V60H90" stroke="#2f6bff"/><circle cx="60" cy="140" r="5" fill="#2f6bff" stroke="none"/><circle cx="140" cy="60" r="5" fill="#2f6bff" stroke="none"/></svg></div>
+    <h3>엔지니어</h3>
+    <div class="face-bot"><strong>구조를 세우는 사람</strong><span>AI와 데이터로 일의 틀을 만듦. 성과 대시보드, AI 어시스턴트 프로젝트의 화면 설계와 시연.</span></div>
+  </article>
+  <article class="face k gut">
+    <div class="face-top"><span>05 / 06</span><span>흐름</span></div>
+    <div class="motif"><svg viewBox="0 0 200 200" fill="none" stroke-width="3"><polyline class="draw" style="--len:320" stroke="#5c8dff" points="6,190 38,172 70,118 102,100 134,64 166,46 196,28"/><circle cx="196" cy="28" r="8" fill="#5c8dff"/></svg></div>
+    <h3>트렌드</h3>
+    <div class="face-bot"><strong>흐름을 읽는 사람</strong><span>지금 사람들이 찾는 것을 먼저 봄. 맡은 브랜드는 전체 프랜차이즈 월 검색량 10위에서 1위로.</span></div>
+  </article>
+  <article class="face w gut">
+    <div class="face-top"><span>06 / 06</span><span>취향</span></div>
+    <div class="motif"><svg viewBox="0 0 200 200" fill="none" stroke="#101114" stroke-width="2"><circle class="draw" style="--len:400" cx="78" cy="84" r="62"/><circle class="draw" style="--len:400" cx="124" cy="118" r="62" stroke="#2f6bff"/></svg></div>
+    <h3>컬처</h3>
+    <div class="face-bot"><strong>문화 안에 사는 사람</strong><span>축구, 요리, 책, 방송. 일 밖에서 채운 것이 일 안의 감각이 됨.</span></div>
+  </article>
+</section>
+
+<section class="nums gut" id="nums">
+  <h2>숫자는 여섯 개만</h2>
+  <div class="grid6">
+    <div><b class="num"><span data-n="2.1" data-d="1">0</span><i>억 회</i></b><span>숏폼 누적 조회수</span></div>
+    <div><b class="num"><span data-n="200">0</span><i>억 원</i></b><span>연 마케팅비 규모의 브랜드</span></div>
+    <div><b class="num"><span data-n="40">0</span><i>억 원</i></b><span>숏폼 예산 품의·관리</span></div>
+    <div><b class="num"><span data-n="1">0</span><i>위</i></b><span>전체 프랜차이즈 월 검색량 · 아하트렌드</span></div>
+    <div><b class="num"><span data-n="726">0</span><i>명</i></b><span>함께한 크리에이터</span></div>
+    <div><b class="num"><span data-n="153">0</span><i>곳</i></b><span>촬영한 매장</span></div>
+  </div>
+</section>
+
+<section class="with" aria-label="함께 일한 곳">
+  <h2 class="gut">함께 일한 곳</h2>
+  <div class="mq" id="mq1"></div>
+  <div class="mq r" id="mq2"></div>
+</section>
+
+<section class="end gut">
+  <h2>일의 자세한 이야기는<br>포트폴리오에</h2>
+  <div class="end-row"><span class="pill">포트폴리오 PDF는 메일 요청</span><span class="pill o">제안은 메일로 받습니다</span></div>
+  <p class="foot">© 2026 유승현 · 고친 날짜 2026.11.27</p>
+</section>
+
+<button class="still" id="still" hidden>움직임 보기</button>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)},root=document.documentElement;
+var mq=window.matchMedia("(prefers-reduced-motion: reduce)"),calm=mq.matches;
+// 달력 무늬
+var cal=$("cal"),on=[3,9,10,11,17,23,24,30,31,32,38],ink=[5,19,27,41];
+for(var i=0;i<49;i++){var c=document.createElement("i");if(on.indexOf(i)>=0)c.className="on";else if(ink.indexOf(i)>=0)c.className="ink";c.style.transitionDelay=(i%7*40+Math.floor(i/7)*40)+"ms";cal.appendChild(c)}
+// 함께 일한 곳
+var A=["제일기획","오리콤","SKT T멤버십","네이버페이","카카오페이","토스애즈","G마켓","11번가"],B=["MBC","tvN","워크맨","포켓몬","네이버 스마트플레이스","윗유","레뷰캐스팅","오픈업AD"];
+function fill(el,list){for(var k=0;k<2;k++){var d=document.createElement("div");if(k)d.setAttribute("aria-hidden","true");list.forEach(function(n){var s=document.createElement("span");s.textContent=n;d.appendChild(s)});el.appendChild(d)}}
+fill($("mq1"),A);fill($("mq2"),B);
+// 굴러가는 낱말
+var roll=$("roll"),ri=0,timer=null;
+function step(){ri++;[].forEach.call(roll.children,function(e){e.style.transition="";e.style.transform="translateY(-"+ri*100+"%)"});
+  if(ri===6)setTimeout(function(){ri=0;[].forEach.call(roll.children,function(e){e.style.transition="none";e.style.transform="none"})},700)}
+// 숫자
+var counted=false;
+function count(now){[].forEach.call(document.querySelectorAll("[data-n]"),function(el){var n=+el.dataset.n,d=+(el.dataset.d||0);
+  if(now){el.textContent=n.toFixed(d);return}var t0=null;requestAnimationFrame(function st(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,4);el.textContent=(n===1?Math.round(10-9*e):n*e).toFixed(n===1?0:d).replace(/\B(?=(\d{3})+(?!\d))/g,",");if(p<1)requestAnimationFrame(st)})})}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+  if(e.target.id==="nums"){if(!counted){counted=true;count(calm)}}else e.target.classList.add("in")})},{threshold:.35});
+[].forEach.call(document.querySelectorAll(".face"),function(f){io.observe(f)});io.observe($("nums"));
+function apply(){root.classList.toggle("calm",calm);var b=$("still");b.hidden=!mq.matches;b.textContent=calm?"움직임 보기":"움직임 멈추기";
+  clearInterval(timer);if(calm){count(true);counted=true}else timer=setInterval(step,1600)}
+$("still").addEventListener("click",function(){calm=!calm;counted=false;apply();window.scrollTo(0,0)});
+apply();
+})();
+</script>
+
+</body>
+</html>
